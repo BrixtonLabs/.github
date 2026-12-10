@@ -8,11 +8,12 @@ Our goal is to make everyday business tools easy enough for any shop owner to us
 
 ## Projects
 
-<img src="https://raw.githubusercontent.com/BrixtonLabs/karvi-pos/main/assets/images/icons/icon.png" alt="Karvi app icon" width="64" height="64" align="left">
-
 ### [Karvi](https://github.com/BrixtonLabs/karvi-pos)
 
-**Business, Simplified.** An offline-first point of sale and business management app for small shops, built with Expo and React Native. Set up your business, manage products and categories, and, as development continues, record sales, track stock and manage customer credit, all from your phone.
+<p>
+<a href="https://github.com/BrixtonLabs/karvi-pos"><img src="https://raw.githubusercontent.com/BrixtonLabs/karvi-pos/main/assets/images/icons/icon.png" alt="Karvi app icon" width="80" height="80" align="left" hspace="12"></a>
+<b>Business, Simplified.</b> An offline-first point of sale and business management app for small shops, built with Expo and React Native. Set up your business, manage products and categories, and, as development continues, record sales, track stock and manage customer credit, all from your phone.
+</p>
 
 <br clear="left">
 
