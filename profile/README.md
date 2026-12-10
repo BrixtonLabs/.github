@@ -1,52 +1,31 @@
-# Brixton Labs OSS
+# Brixton Labs
 
-Welcome to **Brixton Labs OSS** — the open-source ecosystem of Brixton Labs.  
-We build modern, lightweight developer tools, starter templates, and community-driven projects designed to help developers ship faster with clean, minimal foundations.
+We build simple, practical software for small businesses.
 
----
-
-## 🚀 What We Do
-- Starter templates for modern frameworks  
-- Developer-focused CLI tools  
-- Reusable components & utilities  
-- Community-driven open-source projects  
-
-Our goal is to create an accessible, collaborative space where developers of all levels can learn, contribute, and grow.
+Our goal is to make everyday business tools easy enough for any shop owner to use, and reliable enough to work without an internet connection.
 
 ---
 
-## 🌱 Projects
-- **Brixton Starter Template** – Bare-minimum starter project to kick off development  
-- **Create Brixton App (CLI)** – Quickly scaffold Brixton-based projects (coming soon)  
-- More tools and templates launching as the community grows.
+## Projects
+
+<img src="https://raw.githubusercontent.com/BrixtonLabs/karvi-pos/main/assets/images/icons/icon.png" alt="Karvi app icon" width="64" height="64" align="left">
+
+### [Karvi](https://github.com/BrixtonLabs/karvi-pos)
+
+**Business, Simplified.** An offline-first point of sale and business management app for small shops, built with Expo and React Native. Set up your business, manage products and categories, and, as development continues, record sales, track stock and manage customer credit, all from your phone.
+
+<br clear="left">
+
+Karvi is in early development. See its [README](https://github.com/BrixtonLabs/karvi-pos#readme) for features, status and roadmap.
 
 ---
 
-## 🤝 How to Contribute
-We welcome contributions from everyone — whether you're fixing bugs, improving docs, or building new features.
+## Contributing
 
-### **Start contributing in 3 steps:**
-1. **Fork** the repository you want to contribute to  
-2. **Create a branch** for your feature or fix  
-3. **Submit a pull request** with a clear description
-
-Check the `CONTRIBUTING.md` in each project for detailed guidelines.  
-New to open-source? Look for issues labeled **`good first issue`**.
+Issues and pull requests are welcome. Read [Karvi's contributing guide](https://github.com/BrixtonLabs/karvi-pos/blob/main/.github/CONTRIBUTING.md) before you start, and look for issues labelled **`good first issue`**.
 
 ---
 
-## 💬 Join the Community
-Connect with other developers, ask questions, and stay updated on everything happening in the Brixton Labs OSS ecosystem.
+## Community
 
-👉 **Join our Discord:** https://discord.com/invite/bCMUZPjz
-
-We host discussions, share updates, and collaborate on new ideas. Everyone is welcome.
-
----
-
-## 📄 License
-All projects under Brixton Labs OSS are open-source and licensed individually per repository.
-
----
-
-Built with ❤️ by **Brixton Labs** and the open-source community.
+Ask questions, share ideas and follow updates on our [Discord](https://discord.com/invite/bCMUZPjz).
