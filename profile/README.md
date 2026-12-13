@@ -6,24 +6,24 @@ Our goal is to make everyday business tools easy enough for any shop owner to us
 
 ---
 
-## Projects
+## Products
 
-<a href="https://github.com/BrixtonLabs/karvi-pos"><img src="https://raw.githubusercontent.com/BrixtonLabs/karvi-pos/main/assets/images/icons/icon.png" alt="Karvi app icon" width="80" height="80"></a>
+### Karvi
 
-### [Karvi](https://github.com/BrixtonLabs/karvi-pos)
+**Business, Simplified.** An offline-first point of sale and business management app for small shops. Set up your business, manage products and categories, record sales, track stock and manage customer credit, all from your phone.
 
-**Business, Simplified.** An offline-first point of sale and business management app for small shops, built with Expo and React Native. Set up your business, manage products and categories, and, as development continues, record sales, track stock and manage customer credit, all from your phone.
-
-Karvi is in early development. See its [README](https://github.com/BrixtonLabs/karvi-pos#readme) for features, status and roadmap.
+Karvi is commercial, proprietary software, currently in early development.
 
 ---
 
-## Contributing
+## Closed source
 
-Issues and pull requests are welcome. Read [Karvi's contributing guide](https://github.com/BrixtonLabs/karvi-pos/blob/main/.github/CONTRIBUTING.md) before you start, and look for issues labelled **`good first issue`**.
+All Brixton Labs software is proprietary and closed source. Our repositories are private, and nothing in them is licensed for use, copying, modification or redistribution without a written agreement from Brixton Labs.
+
+## Get in touch
+
+Interested in Karvi, a pilot, or a partnership? Reach out through our [Discord](https://discord.com/invite/bCMUZPjz).
 
 ---
 
-## Community
-
-Ask questions, share ideas and follow updates on our [Discord](https://discord.com/invite/bCMUZPjz).
+Copyright (c) Brixton Labs. All rights reserved.
