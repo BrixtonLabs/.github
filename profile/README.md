@@ -8,6 +8,8 @@ Our goal is to make everyday business tools easy enough for any shop owner to us
 
 ## Products
 
+<img src="./assets/karvi-icon.svg" alt="Karvi logo" width="80" height="80">
+
 ### Karvi
 
 **Business, Simplified.** An offline-first point of sale and business management app for small shops. Set up your business, manage products and categories, record sales, track stock and manage customer credit, all from your phone.
